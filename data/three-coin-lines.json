@@ -1,0 +1,14 @@
+{
+  "convention": "heads = 3, tails = 2; build hexagram bottom-to-top (Line 1 to Line 6)",
+  "lineValues": [
+    { "sum": 6, "coins": "3 tails (2+2+2)", "name": "Old Yin (老陰)", "polarity": "yin", "changing": true, "relatesTo": "yang", "probability": "1/8" },
+    { "sum": 7, "coins": "2 tails + 1 head (2+2+3)", "name": "Young Yang (少陽)", "polarity": "yang", "changing": false, "relatesTo": "yang", "probability": "3/8" },
+    { "sum": 8, "coins": "1 tail + 2 heads (2+3+3)", "name": "Young Yin (少陰)", "polarity": "yin", "changing": false, "relatesTo": "yin", "probability": "3/8" },
+    { "sum": 9, "coins": "3 heads (3+3+3)", "name": "Old Yang (老陽)", "polarity": "yang", "changing": true, "relatesTo": "yin", "probability": "1/8" }
+  ],
+  "interactiveTools": {
+    "enCoinCalculator": "https://yiinsight.com/tools/i-ching-coin-calculator",
+    "enMultipleChangingLinesGuide": "https://yiinsight.com/guides/i-ching-multiple-changing-lines",
+    "enHexagramLibrary": "https://yiinsight.com/hexagrams"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "year": 2027,
+  "stemBranch": {
+    "hanzi": "丁未",
+    "pinyin": "Ding Wei",
+    "english": "Yin Fire Goat (Sheep)"
+  },
+  "boundaries": {
+    "solarLiChun": {
+      "utc": "2027-02-04T01:46:18.000Z",
+      "utcPlus8": "2027-02-04T09:46:18+08:00",
+      "usedBy": ["BaZi Four Pillars (八字四柱)", "Xuan Kong Flying Stars (玄空飛星)", "Solar-term calendar systems"]
+    },
+    "lunarNewYear": {
+      "date": "2027-02-06",
+      "nextLunarNewYear": "2028-01-26",
+      "usedBy": ["Folk Chinese Zodiac (民俗生肖)", "Lunar calendar festivals"]
+    }
+  },
+  "interactiveTools": {
+    "enZodiac2027": "https://yiinsight.com/tools/chinese-zodiac-2027",
+    "twZodiac2027": "https://yiinsight.com/tw/tools/chinese-zodiac-2027",
+    "enBaziCalculator": "https://yiinsight.com/bazi-calculator",
+    "twBaziCalculator": "https://yiinsight.com/tw/bazi-calculator",
+    "enFlyingStars2027": "https://yiinsight.com/tools/flying-stars-2027"
+  }
+}
