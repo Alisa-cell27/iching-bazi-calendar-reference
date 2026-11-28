@@ -48,6 +48,10 @@ Machine-readable JSON: [`data/three-coin-lines.json`](data/three-coin-lines.json
 
 ---
 
-## License
+## Contact & License
+
+- **General & Partnerships**: [hello@yiinsight.com](mailto:hello@yiinsight.com)
+- **Support**: [support@yiinsight.com](mailto:support@yiinsight.com)
+- **Website**: https://yiinsight.com
 
 MIT — maintained by [YiInsight](https://yiinsight.com) for cultural study, deterministic chart verification, and open reference.
